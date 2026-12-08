@@ -7,7 +7,7 @@ export default function App() {
       <Text>Estoy aprendiendo React Native</Text>
       <Text>EDUAP</Text>
       <Text>MI PERFIL</Text>
-        <Text>Nombre: Andres Carpio</Text>
+        <Text>Nombre: Sebastian Carabajo</Text>
         <Text>Curso: Segundo BGU</Text>
         <Text>Especialidad: Desarrollo de Software</Text>
       <Text>Menú principal</Text>
